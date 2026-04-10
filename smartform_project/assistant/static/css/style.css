@@ -1,0 +1,71 @@
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    font-family: Arial, sans-serif;
+}
+
+/* Glass Card */
+.glass-card{
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.15);
+    padding:40px;
+    border-radius:15px;
+    width:400px;
+    color:white;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease;
+}
+
+/* Inputs */
+.input-field{
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.input-field:focus{
+    transform:scale(1.03);
+    box-shadow:0 0 10px cyan;
+}
+
+/* Button animation */
+.submit-btn{
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* Loader animation */
+.loader{
+    border:5px solid #fff;
+    border-top:5px solid cyan;
+    border-radius:50%;
+    width:40px;
+    height:40px;
+    animation:spin 1s linear infinite;
+    margin:auto;
+}
+
+@keyframes spin{
+    100%{ transform:rotate(360deg); }
+}
+
+/* Suggestion animation */
+#suggestions li{
+    opacity:0;
+    transform:translateX(-20px);
+    animation:slideIn 0.5s forwards;
+    margin-bottom:8px;
+}
+
+@keyframes slideIn{
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
